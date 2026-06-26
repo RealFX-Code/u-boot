@@ -10,7 +10,6 @@
 #include <ram.h>
 #include <serial.h>
 #include <asm/io.h>
-#include <asm/armv7m.h>
 
 int dram_init(void)
 {

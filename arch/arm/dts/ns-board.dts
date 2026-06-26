@@ -17,8 +17,7 @@
 
 	memory {
 		device_type = "memory";
-		reg = <0x00000000 0x08000000>,
-		      <0x88000000 0x08000000>;
+		reg = <0x00000000 0x08000000>;
 	};
 
 	aliases {
@@ -52,6 +51,7 @@
 };
 
 &uart0 {
-	clock-frequency = <125000000>;
+	clock-frequency = <100000000>;
+	bootph-all;
 	status = "okay";
 };
